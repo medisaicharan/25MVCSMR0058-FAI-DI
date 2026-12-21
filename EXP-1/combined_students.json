@@ -1,0 +1,212 @@
+[
+    {
+        "id": 1,
+        "name": "Arjun Kumar",
+        "marks": {
+            "math": 85,
+            "science": 90,
+            "english": 78,
+            "computer": 92
+        },
+        "total": 345,
+        "percentage": 86.25,
+        "grade": "A",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Sincere@april.biz",
+            "phone": "1-770-736-8031 x56442",
+            "city": "Gwenborough",
+            "company": "Romaguera-Crona",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 2,
+        "name": "Divya Patel",
+        "marks": {
+            "math": 76,
+            "science": 82,
+            "english": 88,
+            "computer": 91
+        },
+        "total": 337,
+        "percentage": 84.25,
+        "grade": "A",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Shanna@melissa.tv",
+            "phone": "010-692-6593 x09125",
+            "city": "Wisokyburgh",
+            "company": "Deckow-Crist",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 3,
+        "name": "Manoj Reddy",
+        "marks": {
+            "math": 65,
+            "science": 72,
+            "english": 68,
+            "computer": 75
+        },
+        "total": 280,
+        "percentage": 70.0,
+        "grade": "B",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Nathan@yesenia.net",
+            "phone": "1-463-123-4447",
+            "city": "McKenziehaven",
+            "company": "Romaguera-Jacobson",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 4,
+        "name": "Keerthi Rao",
+        "marks": {
+            "math": 94,
+            "science": 96,
+            "english": 91,
+            "computer": 98
+        },
+        "total": 379,
+        "percentage": 94.75,
+        "grade": "A+",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Julianne.OConner@kory.org",
+            "phone": "493-170-9623 x156",
+            "city": "South Elvis",
+            "company": "Robel-Corkery",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 5,
+        "name": "Aditya Verma",
+        "marks": {
+            "math": 55,
+            "science": 62,
+            "english": 58,
+            "computer": 70
+        },
+        "total": 245,
+        "percentage": 61.25,
+        "grade": "C",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Lucio_Hettinger@annie.ca",
+            "phone": "(254)954-1289",
+            "city": "Roscoeview",
+            "company": "Keebler LLC",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 6,
+        "name": "Pooja Sharma",
+        "marks": {
+            "math": 88,
+            "science": 84,
+            "english": 90,
+            "computer": 86
+        },
+        "total": 348,
+        "percentage": 87.0,
+        "grade": "A",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Karley_Dach@jasper.info",
+            "phone": "1-477-935-8478 x6430",
+            "city": "South Christy",
+            "company": "Considine-Lockman",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 7,
+        "name": "Nikhil Das",
+        "marks": {
+            "math": 72,
+            "science": 75,
+            "english": 80,
+            "computer": 78
+        },
+        "total": 305,
+        "percentage": 76.25,
+        "grade": "B",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Telly.Hoeger@billy.biz",
+            "phone": "210.067.6132",
+            "city": "Howemouth",
+            "company": "Johns Group",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 8,
+        "name": "Sravani Reddy",
+        "marks": {
+            "math": 98,
+            "science": 95,
+            "english": 97,
+            "computer": 99
+        },
+        "total": 389,
+        "percentage": 97.25,
+        "grade": "A+",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Sherwood@rosamond.me",
+            "phone": "586.493.6943 x140",
+            "city": "Aliyaview",
+            "company": "Abernathy Group",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 9,
+        "name": "Varun Mehta",
+        "marks": {
+            "math": 42,
+            "science": 48,
+            "english": 55,
+            "computer": 50
+        },
+        "total": 195,
+        "percentage": 48.75,
+        "grade": "F",
+        "result": "Fail",
+        "extra_info": {
+            "email": "Chaim_McDermott@dana.io",
+            "phone": "(775)976-6794 x41206",
+            "city": "Bartholomebury",
+            "company": "Yost and Sons",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 10,
+        "name": "Harika Nair",
+        "marks": {
+            "math": 81,
+            "science": 87,
+            "english": 83,
+            "computer": 89
+        },
+        "total": 340,
+        "percentage": 85.0,
+        "grade": "A",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Rey.Padberg@karina.biz",
+            "phone": "024-648-3804",
+            "city": "Lebsackbury",
+            "company": "Hoeger LLC",
+            "data_source": "API"
+        }
+    }
+]
